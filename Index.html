@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LINK VOLCANO LOVERS V2</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+        }
+        .volcano-gradient {
+            background: linear-gradient(135deg, #ea580c 0%, #dc2626 50%, #991b1b 100%);
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .page-transition {
+            animation: fadeIn 0.25s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #475569; border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: #f97316; }
+    </style>
+</head>
+<body class="min-h-screen pb-12 selection:bg-orange-500 selection:text-white">
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-40 glass-card border-b border-slate-800 px-4 py-3.5 shadow-lg">
+        <div class="max-w-3xl mx-auto flex items-center justify-between">
+            <div class="flex items-center gap-2.5 cursor-pointer" onclick="navigate('home')">
+                <div class="w-9 h-9 rounded-xl volcano-gradient flex items-center justify-center text-lg shadow-md shadow-orange-600/30">
+                    🌋
+                </div>
+                <div>
+                    <h1 class="font-extrabold text-sm sm:text-base tracking-wide text-white leading-tight">LINK VOLCANO LOVERS <span class="text-orange-400">V2</span></h1>
+                    <p class="text-[11px] text-slate-400">Komunitas & Eksplorasi Gunung Berapi</p>
+                </div>
+            </div>
+            <button id="btn-home" onclick="navigate('home')" class="hidden text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 px-3 py-2 rounded-lg border border-slate-700 transition">
+                ← Menu Utama
+            </button>
+        </div>
+    </header>
+
+    <main class="max-w-3xl mx-auto px-4 pt-6">
+
+        <!-- ==================== HALAMAN UTAMA (HOME) ==================== -->
+        <section id="page-home" class="page-transition space-y-5">
+            <div class="volcano-gradient rounded-2xl p-6 shadow-xl relative overflow-hidden">
+                <div class="relative z-10">
+                    <span class="inline-block bg-black/30 text-orange-100 text-[11px] font-bold px-2.5 py-1 rounded-full mb-2">OFFICIAL HUB V2</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-1">Selamat Datang, Volcano Lovers!</h2>
+                    <p class="text-orange-100/90 text-sm">Pilih menu di bawah ini untuk memulai eksplorasi, pendataan gunung, atau kreasi AI.</p>
+                </div>
+                <div class="absolute -right-6 -bottom-8 text-8xl opacity-20 select-none">🌋</div>
+            </div>
+
+            <div class="grid gap-4">
+                <!-- Pilihan 1 -->
+                <button onclick="navigate('tutorial-menu')" class="group text-left glass-card hover:border-orange-500/60 p-5 rounded-2xl transition-all duration-200 hover:-translate-y-0.5 shadow-lg flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-red-500/20 border border-red-500/30 flex items-center justify-center text-2xl shrink-0 group-hover:scale-110 transition">
+                        🔥
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs font-bold text-orange-400">MENU 01</span>
+                        </div>
+                        <h3 class="font-bold text-base sm:text-lg text-white group-hover:text-orange-300 transition">TUTORIAL ERUPSI RAHWA SEPERTI DI TIKTOK</h3>
+                        <p class="text-xs text-slate-400 mt-0.5">Tonton video tutorial YouTube atau baca panduan ringkas & keselamatan.</p>
+                    </div>
+                    <span class="text-slate-500 group-hover:text-orange-400 text-xl">→</span>
+                </button>
+
+                <!-- Pilihan 2 -->
+                <button onclick="navigate('daftar-grup')" class="group text-left glass-card hover:border-orange-500/60 p-5 rounded-2xl transition-all duration-200 hover:-translate-y-0.5 shadow-lg flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-orange-500/20 border border-orange-500/30 flex items-center justify-center text-2xl shrink-0 group-hover:scale-110 transition">
+                        📋
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs font-bold text-orange-400">MENU 02</span>
+                            <span class="text-[10px] bg-emerald-500/20 text-emerald-300 px-2 py-0.5 rounded-full font-semibold">14 Fitur Lengkap</span>
+                        </div>
+                        <h3 class="font-bold text-base sm:text-lg text-white group-hover:text-orange-300 transition">DAFTAR GRUP VOLCANO LOVERS</h3>
+                        <p class="text-xs text-slate-400 mt-0.5">Formulir data gunung, 14 fitur pelacakan vulkanologi, salin & kirim ke WhatsApp.</p>
+                    </div>
+                    <span class="text-slate-500 group-hover:text-orange-400 text-xl">→</span>
+                </button>
+
+                <!-- Pilihan 3 -->
+                <button onclick="navigate('workspace')" class="group text-left glass-card hover:border-orange-500/60 p-5 rounded-2xl transition-all duration-200 hover:-translate-y-0.5 shadow-lg flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-amber-500/20 border border-amber-500/30 flex items-center justify-center text-2xl shrink-0 group-hover:scale-110 transition">
+                        🎵
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs font-bold text-orange-400">MENU 03</span>
+                        </div>
+                        <h3 class="font-bold text-base sm:text-lg text-white group-hover:text-orange-300 transition">VOLCANO LOVERS WORKSPACE</h3>
+                        <p class="text-xs text-slate-400 mt-0.5">Studio Lagu AI (Suno) & Studio Video AI untuk kreasi konten komunitas.</p>
+                    </div>
+                    <span class="text-slate-500 group-hover:text-orange-400 text-xl">→</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- ==================== HALAMAN 1A: PILIHAN TUTORIAL ==================== -->
+        <section id="page-tutorial-menu" class="hidden page-transition space-y-4">
+            <div class="glass-card p-6 rounded-2xl">
+                <span class="text-xs font-bold text-orange-400 uppercase tracking-wider">Menu 01</span>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-white mt-1 mb-2">TUTORIAL ERUPSI RAHWA SEPERTI DI TIKTOK</h2>
+                <p class="text-sm text-slate-400 mb-6">Silakan pilih format panduan yang ingin Anda akses di bawah ini:</p>
+
+                <div class="space-y-3">
+                    <a href="https://youtu.be/8FdMLEhRlho?si=DNb8AdCwb4ZJyvIF" target="_blank" rel="noopener noreferrer" class="w-full volcano-gradient hover:opacity-95 text-white font-bold py-4 px-5 rounded-xl flex items-center justify-between shadow-lg shadow-red-600/20 transition">
+                        <div class="flex items-center gap-3">
+                            <span class="text-2xl">▶️</span>
+                            <div class="text-left">
+                                <div class="text-base">VIDEO TUTORIAL</div>
+                                <div class="text-xs font-normal text-orange-100">Buka langsung di YouTube</div>
+                            </div>
+                        </div>
+                        <span class="text-sm bg-black/25 px-3 py-1 rounded-lg">Tonton ↗</span>
+                    </a>
+
+                    <button onclick="navigate('tutorial-singkat')" class="w-full bg-slate-800 hover:bg-slate-700 border border-slate-600 text-white font-bold py-4 px-5 rounded-xl flex items-center justify-between transition">
+                        <div class="flex items-center gap-3">
+                            <span class="text-2xl">📖</span>
+                            <div class="text-left">
+                                <div class="text-base">TUTORIAL SINGKAT</div>
+                                <div class="text-xs font-normal text-slate-400">Baca langkah-langkah & catatan keamanan</div>
+                            </div>
+                        </div>
+                        <span class="text-slate-400">→</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== HALAMAN 1B: TUTORIAL SINGKAT ==================== -->
+        <section id="page-tutorial-singkat" class="hidden page-transition space-y-4">
+            <div class="flex items-center justify-between">
+                <button onclick="navigate('tutorial-menu')" class="text-xs font-semibold text-orange-400 hover:text-orange-300">← Kembali ke Pilihan Tutorial</button>
+            </div>
+
+            <div class="glass-card p-6 rounded-2xl space-y-5">
+                <div class="border-b border-slate-700 pb-4">
+                    <h2 class="text-xl sm:text-2xl font-extrabold text-white">TUTORIAL SINGKAT</h2>
+                    <p class="text-sm text-orange-400 font-medium mt-1">Baca di bawah ini:</p>
+                </div>
+
+                <div class="space-y-4 text-sm text-slate-200 leading-relaxed">
+                    <div class="bg-slate-800/70 p-4 rounded-xl border border-slate-700/70">
+                        <h3 class="font-bold text-orange-400 mb-1">1. Persiapan Alat dan Bahan</h3>
+                        <p>Siapkan gula halus, kalium nitrat ($\text{KNO}_3$), timbangan digital, sendok, dan wadah.</p>
+                    </div>
+
+                    <div class="bg-slate-800/70 p-4 rounded-xl border border-slate-700/70">
+                        <h3 class="font-bold text-orange-400 mb-1">2. Penimbangan Bahan</h3>
+                        <p>Bahan ditimbang menggunakan timbangan digital agar jumlahnya dapat diketahui dengan tepat.</p>
+                    </div>
+
+                    <div class="bg-slate-800/70 p-4 rounded-xl border border-slate-700/70">
+                        <h3 class="font-bold text-orange-400 mb-1">3. Proses Pencampuran</h3>
+                        <p>Dalam video, kedua bahan dimasukkan ke dalam wadah dan dicampurkan hingga terlihat merata.</p>
+                    </div>
+
+                    <div class="bg-slate-800/70 p-4 rounded-xl border border-slate-700/70">
+                        <h3 class="font-bold text-orange-400 mb-1">4. Hasil Percobaan</h3>
+                        <p>Setelah proses pencampuran, pembuat video memperlihatkan hasil campuran.</p>
+                    </div>
+
+                    <div class="bg-slate-800/70 p-4 rounded-xl border border-slate-700/70">
+                        <h3 class="font-bold text-orange-400 mb-1">5. Demonstrasi</h3>
+                        <p>Pada bagian akhir, diperlihatkan demonstrasi reaksi pembakaran dari campuran tersebut.</p>
+                    </div>
+
+                    <div class="bg-blue-950/50 border border-blue-500/40 p-4 rounded-xl">
+                        <h3 class="font-bold text-blue-300 mb-1">KESIMPULAN:</h3>
+                        <p class="text-blue-100">Percobaan ini menunjukkan bahwa gula berperan sebagai bahan bakar, sedangkan $\text{KNO}_3$ merupakan oksidator. Keduanya dapat menghasilkan reaksi pembakaran yang cepat.</p>
+                    </div>
+
+                    <div class="bg-red-950/70 border-2 border-red-500/60 p-4 rounded-xl">
+                        <h3 class="font-extrabold text-red-400 flex items-center gap-2 mb-1">
+                            <span>⚠️</span> PERINGATAN:
+                        </h3>
+                        <p class="text-red-100 font-medium">Campuran ini berbahaya dan dapat menyebabkan kebakaran atau ledakan. Jangan mencoba meracik atau menyalakannya sendiri.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== HALAMAN 2: DAFTAR GRUP VOLCANO LOVERS ==================== -->
+        <section id="page-daftar-grup" class="hidden page-transition space-y-6">
+            <div class="glass-card p-6 rounded-2xl">
+                <span class="text-xs font-bold text-orange-400 uppercase">Menu 02 • Formulir Anggota & Data Gunung</span>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-white mt-1">DAFTAR GRUP VOLCANO LOVERS</h2>
+                <p class="text-xs sm:text-sm text-slate-400 mt-1">Isi identitas dan profil gunung berapi Anda. Semua kolom di bawah bisa diisi sesuai data Anda.</p>
+
+                <!-- DATA UTAMA -->
+                <div class="mt-5 space-y-4 border-t border-slate-700 pt-5">
+                    <h3 class="font-bold text-orange-400 text-sm uppercase tracking-wider">Identitas Pemilik & Gunung</h3>
+                    
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Nama pemilik gunung: <span class="text-slate-500 font-normal">(nama boleh bebas)</span></label>
+                        <input type="text" id="f_pemilik" placeholder="Contoh: Raka / Volcano Hunter" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-orange-500 focus:outline-none">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Nama gunung: <span class="text-red-400 font-bold">(wajib)</span></label>
+                        <input type="text" id="f_nama_gunung" required placeholder="Contoh: Gunung Semeru / Gunung Rahwa" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-orange-500 focus:outline-none">
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1">Umur gunung dan pemilik: <span class="text-slate-500 font-normal">(opsional)</span></label>
+                            <input type="text" id="f_umur" placeholder="Contoh: Gunung 10.000 thn / Pemilik 17 thn" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-orange-500 focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1">Daerah lokasi gunung: <span class="text-slate-500 font-normal">(opsional)</span></label>
+                            <input type="text" id="f_lokasi" placeholder="Contoh: Jawa Timur / Sumedang" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-orange-500 focus:outline-none">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 14 FITUR VOLCANO LOVERS -->
+            <div class="space-y-4">
+                <div class="flex items-center justify-between px-1">
+                    <h3 class="font-extrabold text-lg text-white">🌋 14 FITUR VOLCANO LOVERS</h3>
+                    <span class="text-[11px] text-slate-400">Isi fitur yang diperlukan</span>
+                </div>
+
+                <!-- FITUR 1 -->
+                <div class="glass-card p-5 rounded-2xl space-y-3">
+                    <div>
+                        <h4 class="font-bold text-orange-400">1. Volcano Growth Tracker — Pelacak Pertumbuhan Gunung Berapi</h4>
+                        <p class="text-xs text-slate-400 mt-1">Digunakan untuk mencatat perubahan tinggi, bentuk, atau ukuran gunung dari waktu ke waktu. (Catatan pengguna bukan bukti pertumbuhan alami tanpa verifikasi penyebab).</p>
+                    </div>
+                    <div class="grid sm:grid-cols-3 gap-3">
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Tanggal Pengukuran:</label>
+                            <input type="date" id="f1_tgl" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Tinggi Awal (meter/cm):</label>
+                            <input type="text" id="f1_awal" placeholder="cth: 3676 m" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Tinggi Terbaru (meter/cm):</label>
+                            <input type="text" id="f1_baru" placeholder="cth: 3680 m" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs text-slate-300 mb-1">Catatan Perubahan:</label>
+                        <input type="text" id="f1_catatan" placeholder="Tulis catatan perubahan bentuk/kubah lava..." class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                    </div>
+                </div>
+
+                <!-- FITUR 2 -->
+                <div class="glass-card p-5 rounded-2xl space-y-3">
+                    <div>
+                        <h4 class="font-bold text-orange-400">2. Volcano Activity Center — Pusat Aktivitas Gunung Berapi</h4>
+                        <p class="text-xs text-slate-400 mt-1">Tempat mencatat kondisi aktivitas gunung (Tenang, Peningkatan Aktivitas, Erupsi, Pemulihan). Catatan pengguna bukan pengganti informasi resmi otoritas.</p>
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Nama Gunung:</label>
+                            <input type="text" id="f2_gunung" placeholder="Nama gunung" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Tanggal & Waktu (Pilih kalender/jam):</label>
+                            <input type="datetime-local" id="f2_waktu" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs text-slate-300 mb-1.5">Status Aktivitas (pilih 1):</label>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
+                            <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer">
+                                <input type="radio" name="f2_status" value="Tenang" class="accent-orange-500"> Tenang
+                            </label>
+                            <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer">
+                                <input type="radio" name="f2_status" value="Peningkatan Aktivitas" class="accent-orange-500"> Peningkatan Aktivitas
+                            </label>
+                            <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer">
+                                <input type="radio" name="f2_status" value="Erupsi" class="accent-orange-500"> Erupsi
+                            </label>
+                            <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer">
+                                <input type="radio" name="f2_status" value="Pemulihan" class="accent-orange-500"> Pemulihan
+                            </label>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs text-slate-300 mb-1">Catatan Aktivitas:</label>
+                        <input type="text" id="f2_catatan" placeholder="Catatan visual asap kawah, guguran, dll..." class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                    </div>
+                </div>
+
+                <!-- FITUR 3 -->
+                <div class="glass-card p-5 rounded-2xl space-y-3">
+                    <div>
+                        <h4 class="font-bold text-orange-400">3. Volcano Type Explorer — Penjelajah Jenis Gunung Berapi</h4>
+                        <p class="text-xs text-slate-400 mt-1">Mengenal bentuk gunung berapi dan memilih jenis untuk dicatat.</p>
+                    </div>
+                    <div class="space-y-2 text-xs">
+                        <label class="flex items-start gap-2.5 bg-slate-900 p-3 rounded-lg border border-slate-700 cursor-pointer">
+                            <input type="radio" name="f3_jenis" value="Stratovolcano" class="mt-0.5 accent-orange-500">
+                            <div><strong class="text-white">Stratovolcano</strong> — Gunung berapi kerucut berlapis dari lava dan abu</div>
+                        </label>
+                        <label class="flex items-start gap-2.5 bg-slate-900 p-3 rounded-lg border border-slate-700 cursor-pointer">
+                            <input type="radio" name="f3_jenis" value="Gunung berapi perisai / Shield" class="mt-0.5 accent-orange-500">
+                            <div><strong class="text-white">Gunung berapi perisai / Shield</strong> — Lereng landai dari lava cair basal</div>
+                        </label>
+                        <label class="flex items-start gap-2.5 bg-slate-900 p-3 rounded-lg border border-slate-700 cursor-pointer">
+                            <input type="radio" name="f3_jenis" value="Gunung berapi kerucut bara / Cinder cone" class="mt-0.5 accent-orange-500">
+                            <div><strong class="text-white">Gunung berapi kerucut bara / Cinder cone</strong> — Terbuat dari serpihan piroklastik</div>
+                        </label>
+                        <label class="flex items-start gap-2.5 bg-slate-900 p-3 rounded-lg border border-slate-700 cursor-pointer">
+                            <input type="radio" name="f3_jenis" value="Kompleks kaldera" class="mt-0.5 accent-orange-500">
+                            <div><strong class="text-white">Kompleks kaldera</strong> — Gabungan beberapa pusat erupsi atau kawah runtuh</div>
+                        </label>
+                    </div>
+                    <div class="bg-orange-500/10 border border-orange-500/30 p-3 rounded-lg text-xs text-orange-200">
+                        <strong>Info Ciri Stratovolcano:</strong> Memiliki kerucut curam, berlapis lava dan abu, serta erupsi eksplosif.
+                    </div>
+                </div>
+
+                <!-- FITUR 4 -->
+                <div class="glass-card p-5 rounded-2xl space-y-3">
+                    <div>
+                        <h4 class="font-bold text-orange-400">4. Eruption History Timeline — Linimasa Sejarah Erupsi</h4>
+                        <p class="text-xs text-slate-400 mt-1">Mencatat peristiwa erupsi berurutan. (Ditandai sebagai catatan pengguna belum diverifikasi).</p>
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Tanggal / Tahun Erupsi (cth: 1883 atau 15-05-2024):</label>
+                            <input type="text" id="f4_tgl" placeholder="1883 atau 15-05-2024" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Sumber Informasi (opsional):</label>
+                            <input type="text" id="f4_sumber" placeholder="PVMBG / Wikipedia / Catatan" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs text-slate-300 mb-1">Keterangan Peristiwa:</label>
+                        <input type="text" id="f4_ket" placeholder="Jelaskan kronologi singkat erupsi..." class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                    </div>
+                </div>
+
+                <!-- FITUR 5 -->
+                <div class="glass-card p-5 rounded-2xl space-y-3">
+                    <div>
+                        <h4 class="font-bold text-orange-400">5. Volcano Size Comparison — Perbandingan Ukuran Gunung Berapi</h4>
+                        <p class="text-xs text-slate-400 mt-1">Membandingkan ukuran dua gunung dengan satuan konsisten (diukur dari permukaan laut).</p>
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Nama Gunung Pertama:</label>
+                            <input type="text" id="f5_g1" placeholder="cth: Kerinci" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Tinggi Gunung Pertama (m):</label>
+                            <input type="number" id="f5_t1" placeholder="cth: 3805" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Nama Gunung Kedua:</label>
+                            <input type="text" id="f5_g2" placeholder="cth: Rinjani" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Tinggi Gunung Kedua (m):</label>
+                            <input type="number" id="f5_t2" placeholder="cth: 3726" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs text-slate-300 mb-1">Keterangan Tambahan:</label>
+                        <input type="text" id="f5_ket" placeholder="Selisih ketinggian atau catatan..." class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                    </div>
+                </div>
+
+                <!-- FITUR 6 -->
+                <div class="glass-card p-5 rounded-2xl space-y-3">
+                    <div>
+                        <h4 class="font-bold text-orange-400">6. Volcano Anatomy — Anatomi Gunung Berapi</h4>
+                        <p class="text-xs text-slate-400 mt-1">Diagram edukasi bagian-bagian utama gunung berapi (Centang bagian yang diamati/dipelajari):</p>
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-2 text-xs">
+                        <label class="flex items-start gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer">
+                            <input type="checkbox" name="f6_anatomi" value="Kawah" class="mt-0.5 accent-orange-500">
+                            <span><strong>Kawah:</strong> Lubang di puncak tempat keluarnya magma.</span>
+                        </label>
+                        <label class="flex items-start gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer">
+                            <input type="checkbox" name="f6_anatomi" value="Saluran Magma" class="mt-0.5 accent-orange-500">
+                            <span><strong>Saluran Magma:</strong> Pipa jalur naiknya magma.</span>
+                        </label>
+                        <label class="flex items-start gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer">
+                            <input type="checkbox" name="f6_anatomi" value="Dapur Magma" class="mt-0.5 accent-orange-500">
+                            <span><strong>Dapur Magma:</strong> Kantong magma di bawah gunung.</span>
+                        </label>
+                        <label class="flex items-start gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer">
+                            <input type="checkbox" name="f6_anatomi" value="Kerucut Gunung" class="mt-0.5 accent-orange-500">
+                            <span><strong>Kerucut Gunung:</strong> Tubuh tumpukan material vulkanik.</span>
+                        </label>
+                        <label class="flex items-start gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer">
+                            <input type="checkbox" name="f6_anatomi" value="Aliran Lava" class="mt-0.5 accent-orange-500">
+                            <span><strong>Aliran Lava:</strong> Lelehan magma di permukaan.</span>
+                        </label>
+                        <label class="flex items-start gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer">
+                            <input type="checkbox" name="f6_anatomi" value="Lapisan Material" class="mt-0.5 accent-orange-500">
+                            <span><strong>Lapisan Material:</strong> Endapan abu dan tephra.</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- FITUR 7 -->
+                <div class="glass-card p-5 rounded-2xl space-y-3">
+                    <div>
+                        <h4 class="font-bold text-orange-400">7. Volcano Danger Index — Indeks Bahaya Gunung Berapi</h4>
+                        <p class="text-xs text-slate-400 mt-1">Penilaian bahaya untuk konteks edukasi/simulasi. Bukan tingkat bahaya resmi.</p>
+                    </div>
+                    <div>
+                        <label class="block text-xs text-slate-300 mb-1">Nama Gunung:</label>
+                        <input type="text" id="f7_gunung" placeholder="Nama gunung" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                    </div>
+                    <div>
+                        <label class="block text-xs text-slate-300 mb-1.5">Kategori Penilaian Bahaya (Pilihan Ganda):</label>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
+                            <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer">
+                                <input type="radio" name="f7_bahaya" value="Rendah" class="accent-orange-500"> Rendah
+                            </label>
+                            <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer">
+                                <input type="radio" name="f7_bahaya" value="Sedang" class="accent-orange-500"> Sedang
+                            </label>
+                            <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer">
+                                <input type="radio" name="f7_bahaya" value="Tinggi" class="accent-orange-500"> Tinggi
+                            </label>
+                            <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer">
+                                <input type="radio" name="f7_bahaya" value="Sangat Tinggi" class="accent-orange-500"> Sangat Tinggi
+                            </label>
+                        </div>
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Alasan Penilaian:</label>
+                            <input type="text" id="f7_alasan" placeholder="Alasan penilaian edukasi" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Sumber Data (Jika ada):</label>
+                            <input type="text" id="f7_sumber" placeholder="Sumber data" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FITUR 8 -->
+                <div class="glass-card p-5 rounded-2xl space-y-3">
+                    <div>
+                        <h4 class="font-bold text-orange-400">8. Volcano Lovers Community — Komunitas Pecinta Gunung Berapi</h4>
+                        <p class="text-xs text-slate-400 mt-1">Memperkenalkan pemilik gunung, minat, dan catatan komunitas.</p>
+                    </div>
+                    <div class="grid sm:grid-cols-3 gap-3">
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Nama Panggilan / Komunitas:</label>
+                            <input type="text" id="f8_nama" placeholder="Nama / Komunitas" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Gunung Favorit:</label>
+                            <input type="text" id="f8_favorit" placeholder="cth: Merapi / Krakatau" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Minat Utama:</label>
+                            <input type="text" id="f8_minat" placeholder="cth: Erupsi, 3D Modeling" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs text-slate-300 mb-1">Deskripsi Singkat:</label>
+                        <input type="text" id="f8_desc" placeholder="Deskripsi singkat profil komunitas Anda" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                    </div>
+                </div>
+
+                <!-- FITUR 9 -->
+                <div class="glass-card p-5 rounded-2xl space-y-3">
+                    <div>
+                        <h4 class="font-bold text-orange-400">9. Longest Eruption — Erupsi Terlama</h4>
+                        <p class="text-xs text-slate-400 mt-1">Menghitung durasi erupsi berdasarkan tanggal mulai & berakhir.</p>
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Nama Gunung:</label>
+                            <input type="text" id="f9_gunung" placeholder="Nama gunung" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Sumber Data:</label>
+                            <input type="text" id="f9_sumber" placeholder="Sumber data" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Tanggal Mulai:</label>
+                            <input type="date" id="f9_mulai" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Tanggal Berakhir:</label>
+                            <input type="date" id="f9_akhir" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FITUR 10 -->
+                <div class="glass-card p-5 rounded-2xl space-y-3">
+                    <div>
+                        <h4 class="font-bold text-orange-400">10. Most Frequent Eruptions — Erupsi Paling Sering</h4>
+                        <p class="text-xs text-slate-400 mt-1">Membantu mencatat dan membandingkan frekuensi erupsi.</p>
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Nama Gunung:</label>
+                            <input type="text" id="f10_gunung" placeholder="Nama gunung" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Jumlah Peristiwa Erupsi (cth: 45):</label>
+                            <input type="number" id="f10_jumlah" placeholder="45" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Rentang Tahun Pengamatan (cth: 1950 - 2024):</label>
+                            <input type="text" id="f10_rentang" placeholder="1950 - 2024" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Sumber Data:</label>
+                            <input type="text" id="f10_sumber" placeholder="Sumber data" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FITUR 11 -->
+                <div class="glass-card p-5 rounded-2xl space-y-3">
+                    <div>
+                        <h4 class="font-bold text-orange-400">11. Highest Volcano — Gunung Berapi Tertinggi</h4>
+                        <p class="text-xs text-slate-400 mt-1">Mencatat gunung berapi tertinggi berdasarkan kriteria ketinggian.</p>
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Nama Gunung:</label>
+                            <input type="text" id="f11_gunung" placeholder="Nama gunung" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Ketinggian (meter):</label>
+                            <input type="number" id="f11_tinggi" placeholder="cth: 6893" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Dasar Pengukuran (cth: Dari permukaan laut):</label>
+                            <input type="text" id="f11_dasar" placeholder="Dari permukaan laut" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Sumber Data:</label>
+                            <input type="text" id="f11_sumber" placeholder="Sumber data" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FITUR 12 -->
+                <div class="glass-card p-5 rounded-2xl space-y-3">
+                    <div>
+                        <h4 class="font-bold text-orange-400">12. Longest Dormancy — Masa Dorman Terlama</h4>
+                        <p class="text-xs text-slate-400 mt-1">Mencatat rentang waktu ketika gunung tidak menunjukkan erupsi tercatat.</p>
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Nama Gunung:</label>
+                            <input type="text" id="f12_gunung" placeholder="Nama gunung" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Tahun Erupsi Terakhir (cth: 1600):</label>
+                            <input type="number" id="f12_terakhir" placeholder="1600" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Tahun Pengamatan (cth: 2026):</label>
+                            <input type="number" id="f12_amat" placeholder="2026" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Sumber Data:</label>
+                            <input type="text" id="f12_sumber" placeholder="Sumber data" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FITUR 13 -->
+                <div class="glass-card p-5 rounded-2xl space-y-3">
+                    <div>
+                        <h4 class="font-bold text-orange-400">13. Fastest Measured Growth — Pertumbuhan Tercepat Berdasarkan Pengukuran</h4>
+                        <p class="text-xs text-slate-400 mt-1">Membandingkan perubahan tinggi dan laju perubahan per hari/tahun.</p>
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Nama Gunung:</label>
+                            <input type="text" id="f13_gunung" placeholder="Nama gunung" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Tanggal Kedua Pengukuran:</label>
+                            <input type="date" id="f13_tgl" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Tinggi Pengukuran Pertama (m):</label>
+                            <input type="number" id="f13_t1" placeholder="cth: 100" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Tinggi Pengukuran Kedua (m):</label>
+                            <input type="number" id="f13_t2" placeholder="cth: 320" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs text-slate-300 mb-1">Sumber Data:</label>
+                        <input type="text" id="f13_sumber" placeholder="Sumber data" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                    </div>
+                </div>
+
+                <!-- FITUR 14 -->
+                <div class="glass-card p-5 rounded-2xl space-y-3">
+                    <div>
+                        <h4 class="font-bold text-orange-400">14. Biggest Caldera — Kaldera Terbesar</h4>
+                        <p class="text-xs text-slate-400 mt-1">Mencatat dan membandingkan ukuran kaldera gunung berapi.</p>
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Nama Gunung / Kaldera:</label>
+                            <input type="text" id="f14_gunung" placeholder="cth: Kaldera Toba" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Diameter atau Luas (cth: 50):</label>
+                            <input type="text" id="f14_ukuran" placeholder="50" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Satuan Pengukuran (cth: km / km²):</label>
+                            <input type="text" id="f14_satuan" placeholder="km / km²" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1">Sumber Data:</label>
+                            <input type="text" id="f14_sumber" placeholder="Sumber data" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DATA KLASIFIKASI & DETAIL LANJUTAN -->
+            <div class="glass-card p-6 rounded-2xl space-y-5">
+                <h3 class="font-extrabold text-lg text-orange-400 border-b border-slate-700 pb-2">📊 Klasifikasi & Spesifikasi Gunung</h3>
+
+                <!-- Tipe Gunung (Pilih 1) -->
+                <div>
+                    <label class="block text-xs font-bold text-slate-200 mb-2">Tipe gunung (pilih 1):</label>
+                    <div class="grid sm:grid-cols-2 gap-2 text-xs">
+                        <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer"><input type="radio" name="spec_tipe_gunung" value="Strato (kerucut curam)" class="accent-orange-500"> Strato (kerucut curam)</label>
+                        <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer"><input type="radio" name="spec_tipe_gunung" value="Shield (landai)" class="accent-orange-500"> Shield (landai)</label>
+                        <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer"><input type="radio" name="spec_tipe_gunung" value="Maar (banyak kawah freatik)" class="accent-orange-500"> Maar (banyak kawah freatik)</label>
+                        <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer"><input type="radio" name="spec_tipe_gunung" value="Kompleks (terdiri dari beberapa gunung)" class="accent-orange-500"> Kompleks (terdiri dari beberapa gunung)</label>
+                        <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer"><input type="radio" name="spec_tipe_gunung" value="Kaldera (kawah besar)" class="accent-orange-500"> Kaldera (kawah besar)</label>
+                        <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer"><input type="radio" name="spec_tipe_gunung" value="Submarine (dibawah air)" class="accent-orange-500"> Submarine (dibawah air)</label>
+                        <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer"><input type="radio" name="spec_tipe_gunung" value="Cindercone (baru muncul)" class="accent-orange-500"> Cindercone (baru muncul)</label>
+                    </div>
+                </div>
+
+                <!-- Tipe Erupsi (Bisa pilih lebih) -->
+                <div>
+                    <label class="block text-xs font-bold text-slate-200 mb-2">Tipe erupsi (bisa pilih lebih dari 1):</label>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
+                        <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer"><input type="checkbox" name="spec_tipe_erupsi" value="Plinian" class="accent-orange-500"> Plinian</label>
+                        <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer"><input type="checkbox" name="spec_tipe_erupsi" value="Strombolian" class="accent-orange-500"> Strombolian</label>
+                        <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer"><input type="checkbox" name="spec_tipe_erupsi" value="Vulcanian" class="accent-orange-500"> Vulcanian</label>
+                        <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer"><input type="checkbox" name="spec_tipe_erupsi" value="Pelean" class="accent-orange-500"> Pelean</label>
+                        <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer"><input type="checkbox" name="spec_tipe_erupsi" value="Freatik" class="accent-orange-500"> Freatik</label>
+                        <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer"><input type="checkbox" name="spec_tipe_erupsi" value="Freatomagmatik" class="accent-orange-500"> Freatomagmatik</label>
+                        <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer"><input type="checkbox" name="spec_tipe_erupsi" value="Surtseyan" class="accent-orange-500"> Surtseyan</label>
+                        <label class="flex items-center gap-2 bg-slate-900 p-2.5 rounded-lg border border-slate-700 cursor-pointer"><input type="checkbox" name="spec_tipe_erupsi" value="Icelandic" class="accent-orange-500"> Icelandic</label>
+                    </div>
+                </div>
+
+                <!-- Erupsi Besar & Kecil -->
+                <div class="grid sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Erupsi besar yang tercatat:</label>
+                        <input type="text" id="spec_erupsi_besar" placeholder="cth: Tahun 1815 / Letusan Paroksismal" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Erupsi kecil yang tercatat:</label>
+                        <input type="text" id="spec_erupsi_kecil" placeholder="cth: Hembusan abu 2024" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                    </div>
+                </div>
+
+                <!-- VEI (Pilih 1) -->
+                <div>
+                    <label class="block text-xs font-bold text-slate-200 mb-2">VEI — Volcanic Explosivity Index (pilih 1):</label>
+                    <div class="grid grid-cols-4 sm:grid-cols-8 gap-2 text-xs">
+                        <label class="flex items-center justify-center gap-1.5 bg-slate-900 p-2 rounded-lg border border-slate-700 cursor-pointer"><input type="radio" name="spec_vei" value="VEI 1" class="accent-orange-500"> VEI 1</label>
+                        <label class="flex items-center justify-center gap-1.5 bg-slate-900 p-2 rounded-lg border border-slate-700 cursor-pointer"><input type="radio" name="spec_vei" value="VEI 2" class="accent-orange-500"> VEI 2</label>
+                        <label class="flex items-center justify-center gap-1.5 bg-slate-900 p-2 rounded-lg border border-slate-700 cursor-pointer"><input type="radio" name="spec_vei" value="VEI 3" class="accent-orange-500"> VEI 3</label>
+                        <label class="flex items-center justify-center gap-1.5 bg-slate-900 p-2 rounded-lg border border-slate-700 cursor-pointer"><input type="radio" name="spec_vei" value="VEI 4" class="accent-orange-500"> VEI 4</label>
+                        <label class="flex items-center justify-center gap-1.5 bg-slate-900 p-2 rounded-lg border border-slate-700 cursor-pointer"><input type="radio" name="spec_vei" value="VEI 5" class="accent-orange-500"> VEI 5</label>
+                        <label class="flex items-center justify-center gap-1.5 bg-slate-900 p-2 rounded-lg border border-slate-700 cursor-pointer"><input type="radio" name="spec_vei" value="VEI 6" class="accent-orange-500"> VEI 6</label>
+                        <label class="flex items-center justify-center gap-1.5 bg-slate-900 p-2 rounded-lg border border-slate-700 cursor-pointer"><input type="radio" name="spec_vei" value="VEI 7" class="accent-orange-500"> VEI 7</label>
+                        <label class="flex items-center justify-center gap-1.5 bg-slate-900 p-2 rounded-lg border border-slate-700 cursor-pointer"><input type="radio" name="spec_vei" value="VEI 8" class="accent-orange-500"> VEI 8</label>
+                    </div>
+                </div>
+
+                <!-- Anakan, Kaldera, Teraktif, Tertinggi -->
+                <div class="grid sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Anakan:</label>
+                        <input type="text" id="spec_anakan" placeholder="cth: Anak Krakatau" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Kaldera:</label>
+                        <input type="text" id="spec_kaldera" placeholder="Nama / ukuran kaldera" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Gunung teraktif:</label>
+                        <input type="text" id="spec_teraktif" placeholder="Nama gunung teraktif" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Gunung tertinggi:</label>
+                        <input type="text" id="spec_tertinggi" placeholder="Nama gunung tertinggi" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                    </div>
+                </div>
+
+                <!-- Status Gunung (Pilih 1) -->
+                <div>
+                    <label class="block text-xs font-bold text-slate-200 mb-2">Status gunung (pilih 1):</label>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
+                        <label class="flex items-center gap-2 bg-emerald-950/50 p-2.5 rounded-lg border border-emerald-700/50 cursor-pointer"><input type="radio" name="spec_status_gunung" value="Normal (Level I)" class="accent-emerald-500"> Normal I</label>
+                        <label class="flex items-center gap-2 bg-yellow-950/50 p-2.5 rounded-lg border border-yellow-700/50 cursor-pointer"><input type="radio" name="spec_status_gunung" value="Waspada (Level II)" class="accent-yellow-500"> Waspada II</label>
+                        <label class="flex items-center gap-2 bg-orange-950/50 p-2.5 rounded-lg border border-orange-700/50 cursor-pointer"><input type="radio" name="spec_status_gunung" value="Siaga (Level III)" class="accent-orange-500"> Siaga III</label>
+                        <label class="flex items-center gap-2 bg-red-950/50 p-2.5 rounded-lg border border-red-700/50 cursor-pointer"><input type="radio" name="spec_status_gunung" value="Awas (Level IV)" class="accent-red-500"> Awas IV</label>
+                    </div>
+                </div>
+
+                <!-- Tinggi & Deskripsi -->
+                <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1">Tinggi gunung:</label>
+                    <input type="text" id="spec_tinggi_total" placeholder="cth: 3.676 mdpl" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1">Deskripsi gunung:</label>
+                    <textarea id="spec_deskripsi" rows="3" placeholder="Tuliskan deskripsi lengkap gunung Anda..." class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white"></textarea>
+                </div>
+
+                <!-- TOMBOL GENERATE HASIL -->
+                <button onclick="generateVolcanoReport()" class="w-full volcano-gradient hover:opacity-95 text-white font-extrabold py-3.5 px-5 rounded-xl shadow-lg shadow-orange-600/30 transition">
+                    ⚡ BUAT SALINAN DATA VOLCANO LOVERS
+                </button>
+            </div>
+
+            <!-- HASIL SALINAN & KIRIM WHATSAPP -->
+            <div id="result-box" class="hidden glass-card p-6 rounded-2xl border-2 border-orange-500/50 space-y-4">
+                <div class="flex items-center justify-between">
+                    <h3 class="font-bold text-base text-orange-400">📄 Hasil Salinan Siap Kirim</h3>
+                    <span class="text-[11px] bg-emerald-500/20 text-emerald-300 px-2.5 py-0.5 rounded-full">Tercatat Real-Time</span>
+                </div>
+                <textarea id="hasil-teks" rows="10" readonly class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3.5 text-xs font-mono text-slate-200 focus:outline-none"></textarea>
+                
+                <div class="grid sm:grid-cols-2 gap-3">
+                    <button onclick="copyVolcanoReport()" class="bg-slate-800 hover:bg-slate-700 border border-slate-600 text-white font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 transition text-sm">
+                        📋 Salin Hasilnya
+                    </button>
+                    <button onclick="sendVolcanoToWA()" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 shadow-lg shadow-emerald-600/20 transition text-sm">
+                        💬 Kirim ke WhatsApp
+                    </button>
+                </div>
+            </div>
+
+            <!-- DAFTAR ANGGOTA YANG MASUK & BARU SALIN / KIRIM (REAL-TIME LOCAL + LIVE LOG) -->
+            <div class="glass-card p-6 rounded-2xl space-y-4">
+                <div class="flex items-center justify-between border-b border-slate-700 pb-3">
+                    <div>
+                        <h3 class="font-bold text-base text-white flex items-center gap-2">
+                            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                            Anggota yang Masuk & Baru Generate / Kirim
+                        </h3>
+                        <p class="text-xs text-slate-400">Daftar anggota nyata yang baru saja membuat salinan atau mengirim data.</p>
+                    </div>
+                    <span id="member-count" class="text-xs font-bold bg-orange-500/20 text-orange-300 px-2.5 py-1 rounded-lg">0 Anggota</span>
+                </div>
+
+                <div id="member-list" class="space-y-2.5 max-h-72 overflow-y-auto pr-1">
+                    <!-- Diisi via JavaScript secara real-time -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== HALAMAN 3: VOLCANO LOVERS WORKSPACE ==================== -->
+        <section id="page-workspace" class="hidden page-transition space-y-6">
+            <div class="glass-card p-6 rounded-2xl space-y-5">
+                <div class="border-b border-slate-700 pb-4">
+                    <span class="text-xs font-bold text-orange-400 uppercase">Menu 03 • Creative Hub</span>
+                    <h2 class="text-xl sm:text-2xl font-extrabold text-white mt-1">VOLCANO LOVERS WORKSPACE</h2>
+                </div>
+
+                <!-- STUDIO LAGU AI -->
+                <div class="bg-slate-900/90 border border-orange-500/40 rounded-2xl p-5 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h3 class="font-extrabold text-lg text-orange-400 flex items-center gap-2">
+                            <span>🎵</span> STUDIO LAGU AI
+                        </h3>
+                        <span class="text-[11px] bg-emerald-500/20 text-emerald-300 px-2.5 py-0.5 rounded-full font-semibold">Aktif</span>
+                    </div>
+
+                    <!-- STEP 1: IDENTITAS -->
+                    <div id="ws-step-1" class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1">Nama: <span class="text-slate-500 font-normal">(boleh bebas)</span></label>
+                            <input type="text" id="ws_nama" placeholder="Masukkan nama Anda" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-orange-500 focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1">Nomor WhatsApp: <span class="text-red-400 font-bold">(wajib)</span></label>
+                            <input type="tel" id="ws_wa" placeholder="Contoh: 081234567890" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-orange-500 focus:outline-none">
+                        </div>
+                        <button onclick="wsNextToStep2()" class="w-full volcano-gradient text-white font-bold py-3 rounded-xl shadow-md transition">
+                            Selanjutnya →
+                        </button>
+                    </div>
+
+                    <!-- STEP 2: PILIH ENGINE & LIRIK -->
+                    <div id="ws-step-2" class="hidden space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-300 mb-2">Pemilihan Membuat Lagu:</label>
+                            <div class="grid sm:grid-cols-2 gap-3">
+                                <label class="flex items-center justify-between bg-slate-950 border-2 border-orange-500 p-3.5 rounded-xl cursor-pointer">
+                                    <div class="flex items-center gap-2.5">
+                                        <input type="radio" name="ws_engine" value="Suno AI" checked class="accent-orange-500">
+                                        <span class="font-bold text-sm text-white">Suno</span>
+                                    </div>
+                                    <span class="text-[10px] bg-orange-500/20 text-orange-300 px-2 py-0.5 rounded font-semibold">Tersedia</span>
+                                </label>
+
+                                <div class="flex items-center justify-between bg-slate-950/50 border border-slate-800 p-3.5 rounded-xl opacity-60 cursor-not-allowed select-none">
+                                    <div class="flex items-center gap-2.5">
+                                        <input type="radio" disabled class="accent-slate-600">
+                                        <span class="font-bold text-sm text-slate-400 line-through">Gemini</span>
+                                    </div>
+                                    <span class="text-[10px] bg-red-500/20 text-red-400 px-2 py-0.5 rounded font-semibold">Tidak tersedia</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1">Lirik lagu: <span class="text-red-400 font-bold">(wajib)</span></label>
+                            <textarea id="ws_lirik" rows="4" placeholder="Tuliskan lirik lagu bertema gunung berapi di sini..." class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-orange-500 focus:outline-none"></textarea>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1">Gaya lagu (Genre / Mood): <span class="text-red-400 font-bold">(wajib)</span></label>
+                            <input type="text" id="ws_gaya" placeholder="Contoh: Epic Orchestral Rock, Pop Akustik, Phonk..." class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-orange-500 focus:outline-none">
+                        </div>
+
+                        <div class="flex gap-2">
+                            <button onclick="wsBackToStep1()" class="bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold px-4 py-3 rounded-xl text-sm">
+                                ← Kembali
+                            </button>
+                            <button onclick="wsNextToStep3()" class="flex-1 volcano-gradient text-white font-bold py-3 rounded-xl shadow-md transition text-sm">
+                                Lanjut Konfirmasi →
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- STEP 3: KONFIRMASI SALINAN (MAU LANJUT? IYA / TIDAK) -->
+                    <div id="ws-step-3" class="hidden space-y-4">
+                        <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 space-y-2">
+                            <span class="text-xs font-bold text-orange-400">Salinan Pesanan Lagu AI:</span>
+                            <pre id="ws-preview-text" class="text-xs text-slate-200 whitespace-pre-wrap font-mono"></pre>
+                        </div>
+
+                        <div class="bg-slate-800/80 p-4 rounded-xl text-center space-y-3">
+                            <p class="font-bold text-sm text-white">Mau lanjut?</p>
+                            <div class="grid grid-cols-2 gap-3">
+                                <button onclick="wsConfirmYes()" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-2.5 rounded-xl transition">
+                                    Iya
+                                </button>
+                                <button onclick="wsBackToStep2()" class="bg-red-600/80 hover:bg-red-600 text-white font-bold py-2.5 rounded-xl transition">
+                                    Tidak
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- STEP 4: KIRIM KE WHATSAPP ADMIN -->
+                    <div id="ws-step-4" class="hidden space-y-4 text-center bg-emerald-950/40 border border-emerald-500/40 p-5 rounded-xl">
+                        <div class="text-3xl">📲</div>
+                        <h4 class="font-bold text-base text-white">Siap Dikirim ke WhatsApp!</h4>
+                        <p class="text-xs text-slate-300">Pesanan Studio Lagu AI Anda akan dikirim ke nomor tujuan:<br><strong class="text-emerald-400 text-sm">+62 838-5406-8266</strong></p>
+                        
+                        <button onclick="wsSendFinalWA()" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold py-3.5 px-5 rounded-xl shadow-lg shadow-emerald-600/30 flex items-center justify-center gap-2 transition">
+                            🚀 Langsung Kirim ke WhatsApp
+                        </button>
+                        <button onclick="wsBackToStep3()" class="text-xs text-slate-400 hover:text-white underline">
+                            Kembali ke halaman konfirmasi
+                        </button>
+                    </div>
+                </div>
+
+                <!-- STUDIO VIDEO AI (TIDAK TERSEDIA) -->
+                <div class="bg-slate-900/50 border border-slate-800 rounded-2xl p-5 opacity-65 select-none">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <span class="text-2xl grayscale">🎬</span>
+                            <div>
+                                <h3 class="font-bold text-base text-slate-400">STUDIO VIDEO AI</h3>
+                                <p class="text-xs text-slate-500">Pembuat simulasi video erupsi otomatis</p>
+                            </div>
+                        </div>
+                        <span class="text-xs font-bold bg-red-500/20 text-red-400 border border-red-500/30 px-3 py-1 rounded-full">
+                            Sedang Tidak Tersedia
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden bg-slate-800 border border-orange-500 text-white text-xs font-semibold px-4 py-3 rounded-xl shadow-2xl">
+        Notifikasi
+    </div>
+
+    <script>
+        // ==================== NAVIGASI HALAMAN ====================
+        function navigate(pageId) {
+            const pages = ['home', 'tutorial-menu', 'tutorial-singkat', 'daftar-grup', 'workspace'];
+            pages.forEach(p => {
+                document.getElementById('page-' + p).classList.add('hidden');
+            });
+            document.getElementById('page-' + pageId).classList.remove('hidden');
+
+            const btnHome = document.getElementById('btn-home');
+            if (pageId === 'home') {
+                btnHome.classList.add('hidden');
+            } else {
+                btnHome.classList.remove('hidden');
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            toast.textContent = msg;
+            toast.classList.remove('hidden');
+            setTimeout(() => toast.classList.add('hidden'), 3000);
+        }
+
+        // ==================== LOGIKA MENU 2: DAFTAR GRUP & 14 FITUR ====================
+        const STORAGE_KEY = 'volcano_lovers_members_v2';
+
+        function getMembers() {
+            const raw = localStorage.getItem(STORAGE_KEY);
+            return raw ? JSON.parse(raw) : [];
+        }
+
+        function saveMemberActivity(ownerName, volcanoName, actionType) {
+            const members = getMembers();
+            const now = new Date();
+            const timeStr = now.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' }) + ' WIB • ' + now.toLocaleDateString('id-ID');
+            
+            members.unshift({
+                owner: ownerName || 'Anonim Volcano Lover',
+                volcano: volcanoName,
+                action: actionType,
+                time: timeStr
+            });
+
+            // Simpan maksimal 30 riwayat terbaru
+            if (members.length > 30) members.pop();
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(members));
+            renderMembers();
+        }
+
+        function renderMembers() {
+            const listEl = document.getElementById('member-list');
+            const countEl = document.getElementById('member-count');
+            const members = getMembers();
+
+            countEl.textContent = members.length + ' Aktivitas';
+
+            if (members.length === 0) {
+                listEl.innerHTML = `
+                    <div class="text-center py-6 text-xs text-slate-500 bg-slate-900/50 rounded-xl border border-slate-800">
+                        Belum ada anggota yang membuat salinan di sesi perangkat ini.<br>Isi formulir di atas dan klik <strong>Buat Salinan Data</strong> untuk muncul secara real-time!
+                    </div>`;
+                return;
+            }
+
+            listEl.innerHTML = members.map(m => `
+                <div class="bg-slate-900/90 border border-slate-700/80 p-3 rounded-xl flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-full volcano-gradient flex items-center justify-center text-xs font-bold text-white shrink-0">
+                            ${m.owner.charAt(0).toUpperCase()}
+                        </div>
+                        <div>
+                            <div class="text-xs font-bold text-white">${escapeHtml(m.owner)} <span class="text-orange-400">• ${escapeHtml(m.volcano)}</span></div>
+                            <div class="text-[11px] text-slate-400">${m.time}</div>
+                        </div>
+                    </div>
+                    <span class="text-[10px] font-semibold px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 shrink-0">
+                        ${escapeHtml(m.action)}
+                    </span>
+                </div>
+            `).join('');
+        }
+
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        function getRadioVal(name) {
+            const el = document.querySelector(`input[name="${name}"]:checked`);
+            return el ? el.value : '';
+        }
+
+        function getCheckboxVals(name) {
+            const els = document.querySelectorAll(`input[name="${name}"]:checked`);
+            return Array.from(els).map(e => e.value).join(', ');
+        }
+
+        function val(id) {
+            const el = document.getElementById(id);
+            return el ? el.value.trim() : '';
+        }
+
+        function generateVolcanoReport() {
+            const namaGunung = val('f_nama_gunung');
+            if (!namaGunung) {
+                alert('Nama gunung wajib diisi!');
+                document.getElementById('f_nama_gunung').focus();
+                return;
+            }
+
+            const pemilik = val('f_pemilik') || 'Tidak dicantumkan';
+            const umur = val('f_umur');
+            const lokasi = val('f_lokasi');
+
+            let lines = [];
+            lines.push('🌋 *DATA ANGGOTA GRUP VOLCANO LOVERS V2* 🌋');
+            lines.push('====================================');
+            lines.push(`👤 *Nama Pemilik Gunung:* ${pemilik}`);
+            lines.push(`🏔️ *Nama Gunung:* ${namaGunung}`);
+            if (umur) lines.push(`⏳ *Umur Gunung & Pemilik:* ${umur}`);
+            if (lokasi) lines.push(`📍 *Daerah Lokasi:* ${lokasi}`);
+            lines.push('');
+
+            // Cek dan masukkan 14 fitur jika diisi
+            let fiturLines = [];
+
+            if (val('f1_tgl') || val('f1_awal') || val('f1_baru') || val('f1_catatan')) {
+                fiturLines.push(`*1. Volcano Growth Tracker*\n   - Tgl: ${val('f1_tgl') || '-'} | Awal: ${val('f1_awal') || '-'} | Terbaru: ${val('f1_baru') || '-'}\n   - Catatan: ${val('f1_catatan') || '-'}`);
+            }
+            if (val('f2_gunung') || getRadioVal('f2_status') || val('f2_waktu') || val('f2_catatan')) {
+                fiturLines.push(`*2. Volcano Activity Center*\n   - Gunung: ${val('f2_gunung') || namaGunung} | Status: ${getRadioVal('f2_status') || '-'}\n   - Waktu: ${val('f2_waktu') || '-'} | Catatan: ${val('f2_catatan') || '-'}`);
+            }
+            if (getRadioVal('f3_jenis')) {
+                fiturLines.push(`*3. Volcano Type Explorer*\n   - Jenis: ${getRadioVal('f3_jenis')}`);
+            }
+            if (val('f4_tgl') || val('f4_ket')) {
+                fiturLines.push(`*4. Eruption History Timeline*\n   - Tgl/Thn: ${val('f4_tgl') || '-'} | Peristiwa: ${val('f4_ket') || '-'} (Sumber: ${val('f4_sumber') || '-'})`);
+            }
+            if (val('f5_g1') || val('f5_g2')) {
+                fiturLines.push(`*5. Volcano Size Comparison*\n   - ${val('f5_g1') || 'G1'} (${val('f5_t1') || '-'} m) vs ${val('f5_g2') || 'G2'} (${val('f5_t2') || '-'} m)\n   - Ket: ${val('f5_ket') || '-'}`);
+            }
+            if (getCheckboxVals('f6_anatomi')) {
+                fiturLines.push(`*6. Volcano Anatomy*\n   - Bagian diamati: ${getCheckboxVals('f6_anatomi')}`);
+            }
+            if (val('f7_gunung') || getRadioVal('f7_bahaya')) {
+                fiturLines.push(`*7. Volcano Danger Index*\n   - Gunung: ${val('f7_gunung') || namaGunung} | Tingkat Bahaya: ${getRadioVal('f7_bahaya') || '-'}\n   - Alasan: ${val('f7_alasan') || '-'} (Sumber: ${val('f7_sumber') || '-'})`);
+            }
+            if (val('f8_nama') || val('f8_favorit') || val('f8_minat')) {
+                fiturLines.push(`*8. Volcano Lovers Community*\n   - Komunitas: ${val('f8_nama') || '-'} | Favorit: ${val('f8_favorit') || '-'}\n   - Minat: ${val('f8_minat') || '-'} | Desc: ${val('f8_desc') || '-'}`);
+            }
+            if (val('f9_gunung') || val('f9_mulai') || val('f9_akhir')) {
+                fiturLines.push(`*9. Longest Eruption*\n   - Gunung: ${val('f9_gunung') || namaGunung} | Mulai: ${val('f9_mulai') || '-'} s/d ${val('f9_akhir') || '-'} (Sumber: ${val('f9_sumber') || '-'})`);
+            }
+            if (val('f10_gunung') || val('f10_jumlah')) {
+                fiturLines.push(`*10. Most Frequent Eruptions*\n   - Gunung: ${val('f10_gunung') || namaGunung} | Jumlah: ${val('f10_jumlah') || '-'}x (${val('f10_rentang') || '-'})\n   - Sumber: ${val('f10_sumber') || '-'}`);
+            }
+            if (val('f11_gunung') || val('f11_tinggi')) {
+                fiturLines.push(`*11. Highest Volcano*\n   - Gunung: ${val('f11_gunung') || namaGunung} | Tinggi: ${val('f11_tinggi') || '-'} m (${val('f11_dasar') || 'mdpl'})`);
+            }
+            if (val('f12_gunung') || val('f12_terakhir')) {
+                fiturLines.push(`*12. Longest Dormancy*\n   - Gunung: ${val('f12_gunung') || namaGunung} | Erupsi Terakhir: ${val('f12_terakhir') || '-'} s/d ${val('f12_amat') || '-'}`);
+            }
+            if (val('f13_gunung') || val('f13_t1') || val('f13_t2')) {
+                fiturLines.push(`*13. Fastest Measured Growth*\n   - Gunung: ${val('f13_gunung') || namaGunung} | Tgl: ${val('f13_tgl') || '-'} | Ukur 1: ${val('f13_t1') || '-'}m -> Ukur 2: ${val('f13_t2') || '-'}m`);
+            }
+            if (val('f14_gunung') || val('f14_ukuran')) {
+                fiturLines.push(`*14. Biggest Caldera*\n   - Kaldera: ${val('f14_gunung') || '-'} | Ukuran: ${val('f14_ukuran') || '-'} ${val('f14_satuan') || ''}`);
+            }
+
+            if (fiturLines.length > 0) {
+                lines.push('📌 *CATATAN 14 FITUR VOLCANO LOVERS:*');
+                lines.push(fiturLines.join('\n'));
+                lines.push('');
+            }
+
+            // Spesifikasi
+            lines.push('📊 *SPESIFIKASI & KLASIFIKASI GUNUNG:*');
+            if (getRadioVal('spec_tipe_gunung')) lines.push(`• *Tipe Gunung:* ${getRadioVal('spec_tipe_gunung')}`);
+            if (getCheckboxVals('spec_tipe_erupsi')) lines.push(`• *Tipe Erupsi:* ${getCheckboxVals('spec_tipe_erupsi')}`);
+            if (val('spec_erupsi_besar')) lines.push(`• *Erupsi Besar Tercatat:* ${val('spec_erupsi_besar')}`);
+            if (val('spec_erupsi_kecil')) lines.push(`• *Erupsi Kecil Tercatat:* ${val('spec_erupsi_kecil')}`);
+            if (getRadioVal('spec_vei')) lines.push(`• *Skala VEI:* ${getRadioVal('spec_vei')}`);
+            if (val('spec_anakan')) lines.push(`• *Anakan:* ${val('spec_anakan')}`);
+            if (val('spec_kaldera')) lines.push(`• *Kaldera:* ${val('spec_kaldera')}`);
+            if (val('spec_teraktif')) lines.push(`• *Gunung Teraktif:* ${val('spec_teraktif')}`);
+            if (val('spec_tertinggi')) lines.push(`• *Gunung Tertinggi:* ${val('spec_tertinggi')}`);
+            if (getRadioVal('spec_status_gunung')) lines.push(`• *Status Gunung:* ${getRadioVal('spec_status_gunung')}`);
+            if (val('spec_tinggi_total')) lines.push(`• *Tinggi Gunung:* ${val('spec_tinggi_total')}`);
+            if (val('spec_deskripsi')) lines.push(`• *Deskripsi:* ${val('spec_deskripsi')}`);
+
+            const finalText = lines.join('\n');
+            document.getElementById('hasil-teks').value = finalText;
+            document.getElementById('result-box').classList.remove('hidden');
+            document.getElementById('result-box').scrollIntoView({ behavior: 'smooth' });
+
+            saveMemberActivity(pemilik, namaGunung, 'Generate Salinan');
+            showToast('✅ Salinan berhasil dibuat!');
+        }
+
+        function copyVolcanoReport() {
+            const text = document.getElementById('hasil-teks').value;
+            if (!text) return;
+            navigator.clipboard.writeText(text).then(() => {
+                saveMemberActivity(val('f_pemilik') || 'Anonim', val('f_nama_gunung'), 'Menyalin Hasil');
+                showToast('📋 Teks berhasil disalin ke clipboard!');
+            });
+        }
+
+        function sendVolcanoToWA() {
+            const text = document.getElementById('hasil-teks').value;
+            if (!text) return;
+            saveMemberActivity(val('f_pemilik') || 'Anonim', val('f_nama_gunung'), 'Kirim ke WhatsApp');
+            const url = `https://wa.me/?text=${encodeURIComponent(text)}`;
+            window.open(url, '_blank');
+        }
+
+        // ==================== LOGIKA MENU 3: WORKSPACE STUDIO LAGU AI ====================
+        function wsSetStep(stepNum) {
+            [1, 2, 3, 4].forEach(n => {
+                document.getElementById('ws-step-' + n).classList.add('hidden');
+            });
+            document.getElementById('ws-step-' + stepNum).classList.remove('hidden');
+        }
+
+        function wsNextToStep2() {
+            const wa = val('ws_wa');
+            if (!wa) {
+                alert('Nomor WhatsApp wajib diisi!');
+                document.getElementById('ws_wa').focus();
+                return;
+            }
+            wsSetStep(2);
+        }
+
+        function wsBackToStep1() { wsSetStep(1); }
+        function wsBackToStep2() { wsSetStep(2); }
+        function wsBackToStep3() { wsSetStep(3); }
+
+        function wsNextToStep3() {
+            const lirik = val('ws_lirik');
+            const gaya = val('ws_gaya');
+            if (!lirik || !gaya) {
+                alert('Lirik lagu dan Gaya lagu wajib diisi!');
+                return;
+            }
+
+            const nama = val('ws_nama') || 'Anggota Volcano Lovers';
+            const wa = val('ws_wa');
+            const engine = getRadioVal('ws_engine') || 'Suno AI';
+
+            const summary = `🎵 *REQUEST STUDIO LAGU AI - VOLCANO LOVERS*\n` +
+                            `------------------------------------\n` +
+                            `👤 *Nama:* ${nama}\n` +
+                            `📱 *No. WhatsApp:* ${wa}\n` +
+                            `🤖 *AI Engine:* ${engine}\n` +
+                            `🎸 *Gaya Lagu:* ${gaya}\n\n` +
+                            `📝 *Lirik Lagu:*\n${lirik}`;
+
+            document.getElementById('ws-preview-text').textContent = summary;
+            wsSetStep(3);
+        }
+
+        function wsConfirmYes() {
+            wsSetStep(4);
+        }
+
+        function wsSendFinalWA() {
+            const text = document.getElementById('ws-preview-text').textContent;
+            const targetPhone = '6283854068266'; // +62 838-5406-8266
+            const waUrl = `https://wa.me/${targetPhone}?text=${encodeURIComponent(text)}`;
+            window.open(waUrl, '_blank');
+        }
+
+        // Inisialisasi daftar anggota saat halaman dimuat
+        document.addEventListener('DOMContentLoaded', renderMembers);
+    </script>
+</body>
+</html>
